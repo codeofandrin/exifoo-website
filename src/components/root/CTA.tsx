@@ -21,7 +21,7 @@ export function Background() {
 
 export default function CTA() {
   return (
-    <div className="relative mt-20 w-full overflow-hidden">
+    <div className="relative isolate mt-20 w-full overflow-hidden">
       <div className="flex flex-col items-center justify-center px-7 py-20">
         {/* Text */}
         <h1 className="cta-text sm:cta-text-sm font-logo p-1 text-center text-4xl font-bold tracking-tight sm:text-6xl">

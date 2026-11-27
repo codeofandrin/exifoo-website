@@ -4,7 +4,7 @@ import type { Metadata } from "next"
 
 import Button from "@/components/common/Button"
 import DynamicButton from "@/components/download/DynamicButton"
-import Cards from "@/components/download/Cards"
+import BuyMeACoffeeButton from "@/components/common/BuyMeACoffeeButton"
 import { getMacOSDownloadURL } from "@/utils/server/github"
 import ImgAppPreview from "@/assets/images/app_preview_rename_success.png"
 import SVGApple from "@/assets/icons/Apple.svg"
@@ -47,6 +47,14 @@ export default async function Download() {
                   Other downloads
                 </Link>
               </div>
+              {/* Support */}
+              <div className="mt-10 sm:mt-14">
+                <p className="text-sm text-neutral-600">
+                  <span className="font-logo text-logo font-semibold tracking-tight">exifoo</span> is free. If
+                  you enjoy it, you can support the project with a coffee ☕
+                </p>
+                <BuyMeACoffeeButton className="mt-3" />
+              </div>
             </div>
           </div>
           {/* Preview */}
@@ -62,8 +70,7 @@ export default async function Download() {
             </div>
           </div>
         </div>
-        <Cards />
-        <div className="mt-10">
+        <div className="mt-32 sm:mt-80">
           <h2
             id="other-downloads"
             className="scroll-mt-32 text-xl font-semibold text-neutral-700 sm:text-2xl">

@@ -4,6 +4,7 @@ import { GoogleAnalytics } from "@next/third-parties/google"
 
 import Navbar from "@/components/Navbar"
 import Footer from "@/components/Footer"
+import AnnouncementBanner from "@/components/common/AnnouncementBanner"
 import "../globals.css"
 
 export const metadata: Metadata = {
@@ -21,7 +22,10 @@ export default function RootLayout({
     <html lang="en" className="home-root scroll-smooth">
       <body className="flex flex-col items-center">
         <Navbar />
-        <div className="mt-24 w-full">{children}</div>
+        <div className="mt-24 w-full">
+          <AnnouncementBanner />
+          {children}
+        </div>
         <Footer />
         <GoogleAnalytics gaId="AW-16876918424" />
         <SpeedInsights />

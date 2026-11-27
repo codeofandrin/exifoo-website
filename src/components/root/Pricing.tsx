@@ -2,7 +2,7 @@ import Image from "next/image"
 
 import Button from "../common/Button"
 import CTAButton from "../common/CTAButton"
-import { Checkout, GeneralLinks } from "@/utils/constants"
+import { GeneralLinks } from "@/utils/constants"
 import SVGCheck from "@/assets/icons/Check.svg"
 import SVGX from "@/assets/icons/X.svg"
 import ImgBMCLogo from "@/assets/images/bmc_logo.png"
@@ -120,8 +120,8 @@ function CardButton({ theme }: CardButtonPropsType) {
   let btn = <></>
   if (theme === "primary") {
     btn = (
-      <CTAButton href={Checkout.checkoutURL} target="_blank" className="w-full text-sm sm:text-base">
-        Get a license
+      <CTAButton href="/download" className="w-full text-sm sm:text-base">
+        Download for free
       </CTAButton>
     )
   } else if (theme === "accent") {
@@ -162,7 +162,7 @@ export default function Pricing() {
         {/* Description */}
         <h2 className="mt-3 text-center text-neutral-600 sm:mt-5 sm:text-lg">
           <span className="font-logo text-logo font-bold">exifoo</span> is a free and open-source app without
-          any fees. Get a license key for free to get started!
+          any fees. Just download it and get started!
         </h2>
         <div className="mt-20 flex w-full justify-center">
           <Button

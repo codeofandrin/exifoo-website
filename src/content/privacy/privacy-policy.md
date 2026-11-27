@@ -83,29 +83,6 @@ or to optimize your user experience are stored — if the GDPR applies — based
 
 <div class="spacer-2xl"></div>
 
-## External Services
-
-We use various third-party services on our Website. Below, we provide detailed information
-about the specific services we use, their purposes, and the data they collect.
-
-<div class="spacer-lg"></div>
-
-### Payment Service Provider
-
-For payment processing, we use the services of Lemon Squeezy LLC (222 South Main Street, Suite 500, Salt Lake City, UT 84101, USA)
-("Lemon Squeezy", "Payment Service Provider").
-
-<div class="spacer"></div>
-
-The payment process is handled directly by the Payment Service Provider. We do not store or collect this
-data for our own purposes, they're transmitted directly to the Payment Service Provider.
-
-<div class="spacer"></div>
-
-For more information, please refer to Lemon Squeezy's privacy policy: [https://www.lemonsqueezy.com/privacy](https://www.lemonsqueezy.com/privacy)
-
-<div class="spacer-2xl"></div>
-
 ## Links
 
 Our Website contains links to third-party websites. We are not responsible for the content and
